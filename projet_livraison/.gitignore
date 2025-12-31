@@ -1,0 +1,20 @@
+#hada  file khatikom , fih git commands for proper files transmission brk
+# Python files
+*.pyc
+__pycache__/
+
+# Virtual environment folder (important!)
+venv/
+env/
+
+# Django specific
+*.log
+local_settings.py
+
+# Database files (important!)
+db.sqlite3
+/media
+
+# OS generated files
+.DS_Store
+.idea/
